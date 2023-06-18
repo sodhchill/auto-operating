@@ -1,8 +1,8 @@
 name: liquidnodes
 
 on:
-  schedule:
-    - cron: "23 21 * * *"
+  # schedule:
+  #   - cron: "23 21 * * *"
   workflow_dispatch:
 
 env:
@@ -15,7 +15,7 @@ env:
 jobs:
   build:
     timeout-minutes: 20
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
