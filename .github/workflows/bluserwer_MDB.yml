@@ -1,8 +1,8 @@
 name: bluserwer
 
 on:
-  schedule:
-    - cron: "20 21 * * *"
+  # schedule:
+  #   - cron: "20 21 * * *"
   workflow_dispatch:
 
 env:
